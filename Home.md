@@ -1,1 +1,7 @@
-Welcome to the swccg-store wiki!
+StarWars CCG Store
+==================
+
+
+* [Maintenance Mode](WP-Maintenance-Mode-Plugin)
+
+
