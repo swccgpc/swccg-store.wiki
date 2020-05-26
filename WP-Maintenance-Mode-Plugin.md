@@ -1,6 +1,3 @@
-WP Maintenance Mode Plugin
-==========================
-
 
 * The WP Maintenance Mode plugin allows the store to be taken offline, except for the `Admins` and `Shop Manager`.
 * To operate the Maintenance Mode:
